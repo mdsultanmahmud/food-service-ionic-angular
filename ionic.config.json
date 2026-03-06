@@ -1,0 +1,7 @@
+{
+  "name": "foodService",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
